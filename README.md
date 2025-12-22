@@ -84,20 +84,11 @@ The structure mirrors how the experiments were actually conducted.
 ```
 Brain-tumor-fewshot/
 │── README.md
-│── requirements.txt
 │── Main Paper.pdf
 │
 │── notebooks/
 │   └── Brain_Tumour.ipynb   # Full Colab experiment
 │
-│── src/
-│   ├── models.py      # (optional) extracted model components
-│   ├── train.py       # (optional) training logic
-│   └── utils.py
-│
-│── results/
-│   ├── sample_predictions.png
-│   └── evaluation_metrics.png
 ```
 
 ---
