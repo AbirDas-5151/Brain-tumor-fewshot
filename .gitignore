@@ -1,1 +1,19 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
 
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and model weights (download separately)
+data/
+*.pth
+*.pt
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
